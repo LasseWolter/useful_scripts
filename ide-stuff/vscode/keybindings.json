@@ -177,4 +177,9 @@
         "command": "git.openFile",
         "when": "scmFocus"
     },
+    {
+        "key": "escape",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "filesExplorerFocus && !inputFocus"
+    }
 ]

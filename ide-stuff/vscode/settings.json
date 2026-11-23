@@ -1,13 +1,4 @@
 {
-    "gitlens.ai.model": "vscode",
-    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
-
-  // =========================================================
-  // VSCode Vim – mirroring Rider/IdeaVim + .vimrc-base setup
-  // =========================================================
-
-
-  // ---------- Core vim options (mirrors .vimrc-base) ----------
   "vim.enable": true,
   "vim.leader": "<space>",
   "vim.ignorecase": true,
@@ -120,7 +111,7 @@
 
     // LSP
     { "before": ["<leader>", "r", "n"], "commands": ["editor.action.rename"]             },
-    { "before": ["<leader>", "a", "a"],      "commands": ["workbench.action.showCommands"]    },
+    { "before": ["<leader>", "a"],      "commands": ["workbench.action.showCommands"]    },
     { "before": ["<leader>", "f"],      "commands": ["editor.action.formatDocument"]     },
     { "before": ["g", "i"],             "commands": ["editor.action.goToImplementation"] },
     { "before": ["g", "r"],             "commands": ["editor.action.goToReferences"]     },
@@ -163,17 +154,17 @@
     { "before": ["<leader>", "g", "c"],      "commands": ["workbench.view.scm"]           },
     { "before": ["<leader>", "g", "g"],      "commands": ["workbench.view.scm"]           },
     { "before": ["<leader>", "g", "b"],      "commands": ["git.checkout"]                 },
-    { "before": ["<leader>", "g", "a"],      "commands": ["gitlens.toggleFileBlame"]      },
+    { "before": ["<leader>", "g", "a"],      "commands": ["simply-blame.simplyBlame"]      },
     { "before": ["<leader>", "g", "p"],      "commands": ["gitlens.openPullRequestsView"] },
-    { "before": ["<leader>", "g", "h"],      "commands": ["gitlens.showFileHistoryView"]  },
+    { "before": ["<leader>", "g", "h"],      "commands": ["timeline.focus"]  },
     { "before": ["<leader>", "g", "h", "f"], "commands": ["gitlens.showFileHistoryView"]  },
     { "before": ["<leader>", "g", "h", "s"], "commands": ["gitlens.showLineHistoryView"]  },
     { "before": ["<leader>", "h", "r"],      "commands": ["git.revertSelectedRanges"]     },
-    { "before": ["<leader>", "a", "l"], "commands": ["gitlens.copyRemoteFileUrlToClipboard"] },
+    { "before": ["<leader>", "g", "l"], "commands": ["issue.copyGithubPermalink"] },
 
     // Search / navigation
     { "before": ["<leader>", "s", "f"], "commands": ["workbench.action.quickOpen"]      },
-    { "before": ["<leader>", "s", "g"], "commands": ["workbench.action.findInFiles"]    },
+    { "before": ["<leader>", "s", "g"], "commands": ["spyglass.findInProject"]    },
     { "before": ["<leader>", "s", "s"], "commands": ["workbench.action.showAllSymbols"] },
     { "before": ["<leader>", "o"],      "commands": ["workbench.action.gotoSymbol"]     },
     { "before": ["<leader>", "e"],      "commands": ["workbench.files.action.showActiveFileInExplorer"] },
@@ -223,7 +214,7 @@
     { "before": ["<M-,>"], "after": ["<", "g", "v"] },
 
     // Git
-    { "before": ["<leader>", "a", "l"], "commands": ["gitlens.copyRemoteFileUrlToClipboard"] },
+    { "before": ["<leader>", "g", "l"], "commands": ["issue.copyGithubPermalink"] },
 
     // Move lines
     { "before": ["J"],     "commands": ["editor.action.moveLinesDownAction"] },
@@ -297,19 +288,6 @@
 "vim.vimrc.path": "$HOME/.vimrc-base",
 "vim.vimrc.enable": true,
 "editor.wordWrap": "on",
-"gitlens.views.scm.grouped.views": {
-  "commits": true,
-  "branches": true,
-  "remotes": true,
-  "stashes": true,
-  "tags": true,
-  "worktrees": true,
-  "contributors": true,
-  "fileHistory": false,
-  "repositories": true,
-  "searchAndCompare": true,
-  "launchpad": false
-},
 "yaml.disableSchemaDetection": [
   "**/.github/workflows/*.yml",
   "**/.github/workflows/*.yaml",
@@ -317,5 +295,17 @@
   "**/.gitea/workflows/*.yaml",
   "**/.forgejo/workflows/*.yml",
   "**/.forgejo/workflows/*.yaml"
-]
+],
+"workbench.experimental.modernUI": false,
+"workbench.colorCustomizations": {
+  "editorIndentGuide.background1": "#ffff4066",
+  "editorIndentGuide.background2": "#7fff7f66",
+  "editorIndentGuide.background3": "#ff7fff66",
+  "editorIndentGuide.background4": "#4fecec66",
+  "editorIndentGuide.activeBackground1": "#ffff4066",
+  "editorIndentGuide.activeBackground2": "#7fff7f66",
+  "editorIndentGuide.activeBackground3": "#ff7fff66",
+  "editorIndentGuide.activeBackground4": "#4fecec66"
+},
+"git.blame.editorDecoration.enabled": false,
 }
