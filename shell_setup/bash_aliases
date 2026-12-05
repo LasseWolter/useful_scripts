@@ -16,6 +16,7 @@ gcha() {
 alias gco='git checkout'
 alias gcop='git checkout main && git pull'
 alias grs='git restore --staged'
+alias gr='git restore'
 alias gs='git status'
 alias ga='git add'
 alias gaa='git add -A'
@@ -124,7 +125,8 @@ alias rmVimSwp='rm -r ~/.local/state/nvim/swap/*'
 
 alias ls='ls -F --color=auto'
 alias ll='ls -lha --color=auto'
-alias llt='ls -lha --color=auto -t | head'
+alias llt='ls -lha --color=auto -t'
+alias llth='ls -lha --color=auto -t | head'
 alias la='ls -a --color=auto'
 
 
