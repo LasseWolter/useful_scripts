@@ -28,6 +28,10 @@ if command -v pyenv &> /dev/null; then
   eval "$(pyenv init -)"
 fi
 
+# go configs
+export PATH=$PATH:/usr/local/go/bin
+export PATH="$PATH:$(go env GOPATH)/bin"
+
 # Prevent gh cli from using a pager for commands like 'gh issue list'
 export GH_PAGER=
 
