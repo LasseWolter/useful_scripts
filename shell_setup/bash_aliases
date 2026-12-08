@@ -34,9 +34,9 @@ alias gcl='git config --list'
 alias gcll=gitLocalConfigs
 
 # Can only be used if github CLI (gh) is installed
-alias ghpr='gh pr create'
 alias ghb='gh browse'
 alias ghil='gh issue list'
+alias ghpc='gh pr checkout'
 
 gpo () {
         echo Pushing branch $(git symbolic-ref --short HEAD);
